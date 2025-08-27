@@ -17,7 +17,7 @@
     "noImplicitAny": true,
     "strictNullChecks": true,
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./src/*"]
     },
     "plugins": [
       {
